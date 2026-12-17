@@ -10,7 +10,7 @@ Click the calculator in the bar and pick a calculator. Each one shows **her math
 |---|---|---|
 | Be there at | 16:00 | 18:00 |
 | Ready in 5 | 5 minutes | 45 minutes (× 9) |
-| Real price | the price tag | × π at least, × π² for handbags |
+| Real price | what she says it cost | × π at least, × π² for handbags |
 | 2 for 1 | saved the price | saved 0, spent the price |
 | On sale | saved 30%, now free to spend elsewhere | spent 70% |
 | Gift card | cost 0 | cost the full amount |
