@@ -4,7 +4,6 @@
   "herMath": "Hendes matematik",
   "realMath": "Rigtig matematik",
   "invalid": "Det er ikke et tal. Heller ikke i pigematematik.",
-  "hint": "↑↓ lommeregner · Enter næste felt · Esc lukker",
   "disclaimer": "Kun for sjov. Luk den, før hun kigger dig over skulderen.",
   "nextDay": "%1 (i morgen)",
   "minutes": {
@@ -38,7 +37,7 @@
   "price.field": "Pris på mærket",
   "price.placeholder": "1000",
   "price.her": "Pris på mærket",
-  "price.real": "Rigtig pris (× π, mindst)",
+  "price.real": "× π, mindst",
   "price.handbag": "Hvis det er en håndtaske (× π²)",
   "price.quip": "π er minimum. Sko, tasker og alt \"til huset\" går direkte til π².",
   "bogo.field": "Pris for 2 for 1",
@@ -71,7 +70,11 @@
   "weekend.placeholder": "3",
   "weekend.her": "Alene med børnene",
   "weekend.strip": "Dage hun tæller",
-  "weekend.real": "Dage du faktisk er væk",
+  "weekend.real": "Faktisk væk",
   "weekend.inflation": "Pigematematik-inflation",
-  "weekend.quip": "Du tager af sted fredag efter frokost og er hjemme %1. Torsdag er pakning, ikke svigt, og at være træt mandag er ikke at være væk."
+  "weekend.quip": "Du tager af sted fredag efter frokost og er hjemme %1. Torsdag er pakning, ikke svigt, og at være træt mandag er ikke at være væk.",
+  "subtitle": "hendes matematik → rigtig",
+  "key.mode": "lommeregner",
+  "key.next": "næste felt",
+  "key.close": "luk"
 }

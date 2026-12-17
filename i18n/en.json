@@ -4,7 +4,6 @@
   "herMath": "Her math",
   "realMath": "Actual math",
   "invalid": "That's not a number. Not even in girl math.",
-  "hint": "↑↓ calculator · Enter next field · Esc closes",
   "disclaimer": "For entertainment only. Close before she looks over your shoulder.",
   "nextDay": "%1 (tomorrow)",
   "minutes": {
@@ -38,7 +37,7 @@
   "price.field": "Price on the tag",
   "price.placeholder": "1000",
   "price.her": "Price on the tag",
-  "price.real": "Real price (× π, at least)",
+  "price.real": "× π, at least",
   "price.handbag": "If it's a handbag (× π²)",
   "price.quip": "π is the minimum. Shoes, handbags and anything \"for the house\" go straight to π².",
   "bogo.field": "Price of the 2 for 1",
@@ -71,7 +70,11 @@
   "weekend.placeholder": "3",
   "weekend.her": "Alone with the kids",
   "weekend.strip": "Days she counts",
-  "weekend.real": "Days you're actually away",
+  "weekend.real": "Actually away",
   "weekend.inflation": "Girl-math inflation",
-  "weekend.quip": "You leave Friday after lunch and you're home on %1. Thursday is packing, not abandonment, and being tired on Monday is not being away."
+  "weekend.quip": "You leave Friday after lunch and you're home on %1. Thursday is packing, not abandonment, and being tired on Monday is not being away.",
+  "subtitle": "her math → actual math",
+  "key.mode": "calculator",
+  "key.next": "next field",
+  "key.close": "close"
 }

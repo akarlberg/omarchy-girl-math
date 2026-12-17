@@ -2,11 +2,15 @@
   "schemaVersion": 1,
   "id": "kalle.girl-math",
   "name": "Girl Math",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "kalle",
   "description": "Translates girl math into actual math: times, prices, sales, gift cards and weekends away",
-  "kinds": ["bar-widget"],
-  "entryPoints": { "barWidget": "Panel.qml" },
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
   "barWidget": {
     "displayName": "Girl Math",
     "description": "Translates girl math into actual math",
